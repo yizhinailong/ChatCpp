@@ -67,7 +67,7 @@ AlignArrayOfStructures: Right
 #AlignConsecutiveAssignments 对齐连续赋值
 AlignConsecutiveAssignments:
   #是否启用 true/false
-  Enabled: false
+  Enabled: true
 
   #可以跨越空白行进行对齐
   AcrossEmptyLines: true
@@ -153,9 +153,9 @@ AlignConsecutiveBitFields:
 #—————————————————————————————————————8————————————————————————————————————————————————————#
 #连续声明对齐
 AlignConsecutiveDeclarations:
-  Enabled: false
+  Enabled: true
   AcrossEmptyLines: false
-  AcrossComments: false
+  AcrossComments: true
   #该属性未启用
   AlignCompound: false
   #该属性未启用
